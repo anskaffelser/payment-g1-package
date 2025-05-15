@@ -1,16 +1,16 @@
 :path: ../files/
 
-= Step 4 - Create inner SBDH [[s4]]
+= Step 4 - Create SBDH in outer ASiC [[s4]]
 
 
 == Files [[s4-files]]
 
-* link:{path}sbdh.xml[sbdh.xml] - Standard Business Document Header (Inner SBDH)
+* link:{path}sbdh.xml[sbdh.xml] - Standard Business Document Header (SBDH in outer ASiC)
 
 
 == Documentation [[s4-doc]]
 
-The inner SBDH is created based upon the specification by OpenPEPPOL where references to UBL based document types are replaced by corresponding metadata for ISO 20022 document types as defined by BITS.
+The SBDH in outer ASiC is created based upon the specification by OpenPEPPOL where references to UBL based document types are replaced by corresponding metadata for ISO 20022 document types as defined by BITS.
 
 In this step is `StandardBusinessDocumentHeader` used as root element in the document, unlike as described in the specification by OpenPEPPOL. Such use is described in the SBDH standard.
 
@@ -54,7 +54,7 @@ Value `Document` is used for all ISO 20022 document types.
 
 Time of creation:: `2017-05-05T22:00:00`
 
-Defining time of creation of the inner SBDH.
+Defining time of creation of the SBDH in outer ASiC.
 
 
 == References [[s4-ref]]
@@ -71,4 +71,5 @@ Defining time of creation of the inner SBDH.
 |===
 | Date | Description
 | 2017-05-11 | Initial version.
+| 2025-04-03 | Clarifaction - SBDH in outer ASiC, not inner SBDH. There should be no need for validation of SBDHs.
 |===

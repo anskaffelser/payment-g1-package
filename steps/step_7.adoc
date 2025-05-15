@@ -20,7 +20,7 @@ StandardBusinessDocument
     +-- StandardBusinessDocumentHeader
 ----
 
-The instance of `StandardBusinessDocumentHeader` is created similarly to the inner SBDH. Details are defined further below.
+The instance of `StandardBusinessDocumentHeader` is created similarly to the SBDH in outer ASiC. Details are defined further below.
 
 The instance of `ReceptionAcknowledgement` contains an `StandardBusinessDocumentHeader` to be identical to the `StandardBusinessDocumentHeader` received for which the receipt is created.
 
@@ -89,4 +89,5 @@ See *step 4* for futher references.
 |===
 | Date | Description
 | 2017-05-13 | Initial version.
+| 2025-04-03 | Clarifaction - SBDH in outer ASiC, not inner SBDH. There should be no need for validation of SBDHs.
 |===
