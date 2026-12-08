@@ -10,7 +10,7 @@
 
 == Documentation [[s1-doc]]
 
-In this step is an example file from Bits used for the sake of completenes. The ISO 20022 document is not changed in any way. Implementations out here will use their own content.
+In this step is an example file from Bits used for the sake of completeness. The ISO 20022 document is not changed in any way. Implementations out here will use their own content.
 
 
 == References [[s1-ref]]
@@ -24,4 +24,5 @@ link:http://bits.no/[Bits] is responsible for standardization of ISO 20022 finan
 |===
 | Date | Description
 | 2017-05-11 | Initial version.
+| 2026-10-06 | Editorial changes, fixing typos.
 |===
