@@ -32,15 +32,15 @@ The instance of `HandlingException` contains an `StandardBusinessDocumentHeader`
 
 Sender:: `9908:810418052`
 
-PPID identifies sender party, identical to the receiver party in the SBDH received.
+The participant identifier identifies sender party, identical to the receiver party in the SBDH received.
 
 Receiver:: `9908:991825827`
 
-PPID identifies receiver party, identical to the sender party in the SBDH received.
+The participant identifier identifies receiver party, identical to the sender party in the SBDH received.
 
 Document type identifier::  `urn:fdc:difi.no:2017:payment:extras-1::HandlingException##urn:fdc:difi.no:2017:payment:handling:1.0:for:urn:iso:std:iso:20022:tech:xsd:pain.001.001.03:restricted:urn:fdc:bits.no:2017:iso20022:1.5::1.0`
 
-Document type identifier as defined by Difi, follows pattern as defined by OpenPEPPOL.
+Document type identifier as defined by Difi, follows pattern as defined by OpenPeppol.
 
 .How to construct the document type identifier:
 --
@@ -83,7 +83,7 @@ Defining time of creation of the receipt.
 
 * link:https://github.com/difi/iso20022-extras[Payment Extras]
 
-See *step 4* for futher references.
+See *step 4* for further references.
 
 
 == Changelog [[s7-changelog]]
@@ -92,4 +92,5 @@ See *step 4* for futher references.
 |===
 | Date | Description
 | 2017-05-14 | Initial version.
+| 2026-10-06 | Editorial changes, fixing typos.
 |===

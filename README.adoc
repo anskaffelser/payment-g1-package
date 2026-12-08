@@ -1,5 +1,5 @@
 = Packaging of ISO 20022 financial documents
-Agency of Public Management and eGovernment
+Bits AS and The Norwegian Agency for Public and Financial Management (DFØ)
 :doctype: book
 :icons: font
 :toc: left
@@ -9,9 +9,9 @@ Agency of Public Management and eGovernment
 :sectanchors:
 :sectnums:
 
-This project is created to make available the individual steps performed to package ISO 20022 document for transportation using the PEPPOL network.
+This project is created to make available the individual steps performed to package ISO 20022 document for transportation using the Peppol network.
 
-Only aspects needed to be coordinated or are specific to packaging of ISO 20022 documents are descibed here. Familiarity to referenced documentation is expected.
+Only aspects needed to be coordinated or are specific to packaging of ISO 20022 documents are described here. Familiarity to referenced documentation is expected.
 
 Steps on the sending side:
 
@@ -26,3 +26,14 @@ Steps on the receiving side:
 
 * link:steps/step_7.adoc[Step 7 - Create reception acknowledgement message]
 * link:steps/step_8.adoc[Step 8 - Create handling exception message]
+
+== Changelog
+
+[cols="1,4,1", options="header"]
+|===
+| Date | Description | Author
+| 2027-05-18 a|
+* Author updated to Bits AS and DFØ.
+* "PEPPOL" changed to "Peppol"; typos corrected.
+| Siw M. Meckelborg
+|===

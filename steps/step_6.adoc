@@ -5,7 +5,7 @@
 
 == Files [[s6-files]]
 
-* link:{path}peppol-envelope-extension-1_0.xsd[peppol-envelope-extension-1_0.xsd] OpenPEPPOL New Payload XSD
+* link:{path}peppol-envelope-extension-1_0.xsd[peppol-envelope-extension-1_0.xsd] OpenPeppol New Payload XSD
 * link:{path}sbd.xml[sbd.xml] - Standard Business Document (Header) (Outer SBD(H))
 
 
@@ -28,7 +28,7 @@ The SBDH in outer ASiC created as part of *step 3* is inserted in the location o
 
 === Inserting Payload
 
-The outer ASiC is inserted as payload by wrapping the content in the BinaryContent element provided by the OpenPEPPOL New Payload XSD.
+The outer ASiC is inserted as payload by wrapping the content in the BinaryContent element provided by the OpenPeppol New Payload XSD.
 
 [cols="1,3", options="header"]
 .Use of BinaryContent element

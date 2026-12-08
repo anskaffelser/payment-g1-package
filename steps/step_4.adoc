@@ -10,7 +10,7 @@
 
 == Documentation [[s4-doc]]
 
-The SBDH in outer ASiC is created based upon the specification by OpenPEPPOL where references to UBL based document types are replaced by corresponding metadata for ISO 20022 document types as defined by BITS.
+The SBDH in outer ASiC is created based upon the specification by OpenPeppol where references to UBL based document types are replaced by corresponding metadata for ISO 20022 document types as defined by BITS.
 
 In this step is `StandardBusinessDocumentHeader` used as root element in the document, unlike as described in the specification by OpenPEPPOL. Such use is described in the SBDH standard.
 
@@ -19,15 +19,15 @@ In this step is `StandardBusinessDocumentHeader` used as root element in the doc
 
 Sender:: `9908:991825827`
 
-PPID identifies sender party.
+The participant identifier identifies sender party.
 
 Receiver:: `9908:810418052`
 
-PPID identifies receiver party.
+The participant identifier identifies receiver party.
 
 Document type identifier::  `urn:iso:std:iso:20022:tech:xsd:pain.001.001.03::Document##urn:fdc:bits.no:2017:iso20022:1.5::03`
 
-Document type identifier as defined by BITS/Difi, follows pattern as defined by OpenPEPPOL.
+Document type identifier as defined by BITS/Difi, follows pattern as defined by OpenPeppol.
 
 Process identifier:: `urn:fdc:bits.no:2017:profile:01:1.0`
 
@@ -59,8 +59,8 @@ Defining time of creation of the SBDH in outer ASiC.
 
 == References [[s4-ref]]
 
-* link:https://joinup.ec.europa.eu/svn/peppol/TransportInfrastructure/ICT-Transport-OpenPEPPOL-Envelope_Specification-100_2014-01-15.pdf[OpenPEPPOL Envelope Specification]
-* link:https://joinup.ec.europa.eu/svn/peppol/TransportInfrastructure/PEPPOL_Policy%20for%20use%20of%20identifiers-300.pdf[OpenPEPPOL Policy for use of identifiers]
+* link:https://joinup.ec.europa.eu/svn/peppol/TransportInfrastructure/ICT-Transport-OpenPEPPOL-Envelope_Specification-100_2014-01-15.pdf[OpenPeppol Envelope Specification]
+* link:https://joinup.ec.europa.eu/svn/peppol/TransportInfrastructure/PEPPOL_Policy%20for%20use%20of%20identifiers-300.pdf[OpenPeppol Policy for use of identifiers]
 * link:https://en.wikipedia.org/wiki/ISO/IEC_6523[ISO/IEC 6523] (informal)
 * link:http://www.gs1.org/docs/gs1_un-cefact_%20xml_%20profiles/CEFACT_SBDH_TS_version1.3.pdf[UN/CEFACT Standard Business Document Header 1.3]
 
@@ -71,5 +71,6 @@ Defining time of creation of the SBDH in outer ASiC.
 |===
 | Date | Description
 | 2017-05-11 | Initial version.
-| 2025-04-03 | Clarifaction - SBDH in outer ASiC, not inner SBDH. There should be no need for validation of SBDHs.
+| 2025-04-03 | Clarification - SBDH in outer ASiC, not inner SBDH. There should be no need for validation of SBDHs.
+| 2026-10-06 | Editorial changes, fixing typos.
 |===

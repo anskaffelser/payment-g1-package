@@ -7,7 +7,7 @@
 
 * link:{path}iso20022-outer.asice[iso20022-outer.asice] - Generated ASiC containing encrypted inner ASiC.
 
-Key store used in step 3 is reused in this step for both integrity and confidenciality.
+Key store used in step 3 is reused in this step for both integrity and confidentiality.
 
 
 == Documentation [[s5-doc]]
@@ -30,10 +30,10 @@ Method::
 For encryption is CMS used. Encryption using XML Encryption is not allowed.
 
 Prefix/Location::
-Encryptet files may be found as part of the ordinary structure of the ASiC-E files, however a change to prefix encryptet content with `META-INF/EncrptedDataObject/` in addition to postfix is expected.
+Encrypted files may be found as part of the ordinary structure of the ASiC-E files, however a change to prefix encrypted content with `META-INF/EncrptedDataObject/` in addition to postfix is expected.
 
 Postfix/Extension::
-Files encryptet using CMS is postfixed `.p7m`.
+Files encrypted using CMS have postfix `.p7m`.
 
 Mime type::
 In the ASiC-E manifest is the mime type of the source content used, not mime type of the encryption method used.
@@ -62,4 +62,5 @@ See *step 3* for references.
 |===
 | Date | Description
 | 2017-05-11 | Initial version.
+| 2026-10-06 | Editorial changes, fixing typos.
 |===
